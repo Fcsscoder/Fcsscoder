@@ -41,19 +41,6 @@ Minha prática de engenharia se concentra em compreender a fundo o comportamento
 
 ---
 
-## Navegue pelos Estudos de Caso por Trilha
-
-Explore os estudos de caso técnicos no repositório [**`Fcsscoder/case-studies`**](https://github.com/Fcsscoder/case-studies):
-
-- [**Backend e Sistemas Distribuídos**](https://github.com/Fcsscoder/case-studies/tree/main/backend-and-distributed-systems)
-- [**Engenharia Mobile**](https://github.com/Fcsscoder/case-studies/tree/main/mobile-engineering)
-- [**Frontend e Aplicações Web**](https://github.com/Fcsscoder/case-studies/tree/main/frontend-and-web-apps)
-- [**Engenharia de Dados e Privacidade**](https://github.com/Fcsscoder/case-studies/tree/main/data-engineering-and-privacy)
-- [**Full-Stack e Monorepos**](https://github.com/Fcsscoder/case-studies/tree/main/fullstack-and-monorepos)
-- [**Sistemas Embarcados e IoT**](https://github.com/Fcsscoder/case-studies/tree/main/embedded-systems-and-iot)
-
----
-
 ## Contato
 
 - GitHub: [@Fcsscoder](https://github.com/Fcsscoder)
